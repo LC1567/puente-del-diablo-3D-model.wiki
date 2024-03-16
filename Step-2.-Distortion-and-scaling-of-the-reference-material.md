@@ -1,0 +1,8 @@
+# Step 2. Distortion and scaling of the reference material
+
+There aren’t many elevation or section plans published for this aqueduct bridge and after my initial research, it seems there currently exists no really accurate stone-true plan. 
+Instead, the archaeological literature did what it usually does: It copies, scales and reprints old plans (doing all that in the pre-digital era), resulting in some amount of distortion. In the referred publication (Casado 2008, p. 34) it seems like the old French plan has some compression in the height axis (Z normally). In the referred publication  it seems like the old French plan (“alzado y planta”)  has some compression in the height axis, which could also be a product of me scanning the paper pages. It also fails to represent the steps in the pillar. This can be seen much better in the authors 2D plan (“detalles de la estructura en alzado y seccion vertical”), which respects the roman foot units and appears to be scaled more correctly. 
+Therefore, the old French depiction is from here on considered as fairly inaccurate and is only good for estimating the scale of the pillars besides the double gallery in the center. In the end, I scaled the spanish schematic based on pillar width and height of the lower gallery, and assumed, that ‘roundness’ and radius of the arches are more correctly reproduced here. 
+
+![grafik](https://github.com/LC1567/puente-del-diablo-3D-model/assets/161329490/86c9c81e-9c41-4555-a4b9-0cf04185acd4)
+![grafik](https://github.com/LC1567/puente-del-diablo-3D-model/assets/161329490/b86ce69c-e2e0-4162-8626-4a2493d7c45b)
