@@ -2,7 +2,7 @@
 (theoretical implications of 3D reconstruction in archaeology)
 
 ### The wrong Aqueduct
-Even though this _arcuatio_ is probably not suited to stand in water, at least it respects terrain elevation. This realization came to me actually only at the point of positioning the model, so I tried to at least explain this issue thoroughly in this report. Also the scaling is in the end purely eyeballed. 
+Even though this _arcuatio_ is probably not suited to stand in water, at least it respects terrain elevation. This realization came to me actually only at the point of positioning the model, so I tried to at least explain this issue thoroughly in the report. Also the scaling is in the end purely eyeballed. 
 
 ### incomplete data
 Another such potentially fatal realization is the fact that the Spanish literature actually describes the arches of the top gallery to be made of 8 blocks per half-arch plus a keystone, but because of time constraints and language barrier I missed that in my earlier research and couldn’t fix this in time. 
