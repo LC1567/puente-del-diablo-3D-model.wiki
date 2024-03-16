@@ -1,7 +1,7 @@
 # modelling approach and considerations on 3D Printing
 
 A choice that poses itself once the reference images are done, is whether to use box or spline modelling. IMO, the spline can create more complex shapes when modelling based on 2D images but just increases the handy work when dealing with simple geometries. 
-Thanks to the overall uniformity, symmetry and lack of serious architectural decorations (which is typical on a utility building outside of urban spaces), (which seems unsurprising on a utility building outside of urban spaces), box modelling seems to be the better approach, at least for the pillars. The surfaces of cubes can be easily extruded and stretched to match the existing plans, while providing more uniformity and simplicity than spline modelling could in the same amount of time. 
+Thanks to the overall uniformity, symmetry and lack of serious architectural decorations, (which seems unsurprising on a utility building outside of urban spaces), box modelling seems to be the better approach, at least for the pillars. The surfaces of cubes can be easily extruded and stretched to match the existing plans, while providing more uniformity and simplicity than spline modelling could in the same amount of time. 
 With a few cubes a bottom pillar is quickly done. The layers seen in the background image represent the actual block height and indicates how many blocks were used per layer.  
 ![grafik](https://github.com/LC1567/puente-del-diablo-3D-model/assets/161329490/0cfcebf9-2a67-4d07-9da5-fc66d1ce4bb0)
 
