@@ -11,16 +11,22 @@ https://skfb.ly/oSqIK
 ## Archaeological Publications
 Barrett 2021
 R. P. Barratt, Speculating the Past: 3D Reconstruction in Archaeology, in: E. M. Champion (Hrsg.),Virtual Heritage. A Guide (London 2021), 13-23
+
 Casado 2008
 C. F. Casado, Acueductos Romanos en España (Madrid 2008)
+
 Huggett 2004
 J. Huggett, Archaeology and the new technological fetishism. Archeologia e Calcolatori 15, 2004, 81-92
+
 Lopez 2016
 E. Sanchez Lopez–J. Matinez Jimenez, Los Acueductos de Hispania. Construcción y abandono (Madrid 2016)
+
 Patay-Horváth 2014
 A. Patay-Horváth, The virtual 3D reconstruction of the east pediment of the temple of Zeus at Olympia – an old puzzle of classical archaeology in the light of recent technologies, DAACH 1 (2014), 12-22
+
 Remondino 2014
 F. Remondino – S. Campana, 3D Recording and Modelling in Archaeology and Cultural Heritage
+
 Rheinholdt 2013
 C. Rheinholdt, Rez. Zu: U. Quatember, Das Nymphaeum Traiani in Ephesos, 118-142, (Wien 2011), Forschungen in Ephesos XI 2. Gnomon 85, 2013, 167-172
 
